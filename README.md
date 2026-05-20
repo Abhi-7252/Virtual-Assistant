@@ -54,8 +54,6 @@ Virtual-Assistant/
 
 ## ▶️ Run Locally
 
-### 1. Clone Repo
-git clone https://github.com/sumitjangid044/Virtual-Assistant.git
 
 cd Virtual-Assistant
 
